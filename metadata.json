@@ -1,0 +1,9 @@
+{
+  "name": "SU SALON",
+  "description": "A premium Sudanese beauty and grooming platform connecting clients with expert service providers in a royal aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
